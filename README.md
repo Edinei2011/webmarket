@@ -1,2 +1,2 @@
 # webmarket
-file:///D:/preview.html
+preview.html
